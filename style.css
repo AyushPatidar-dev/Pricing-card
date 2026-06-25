@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto Slab', serif;
+}
+
+.price-card {
+    width: 100%;
+    height: auto;
+    padding-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(145deg, #021C4F, #C50337);
+}
+
+.header {
+    width: 100%;
+    text-align: center;
+    margin: 16px 0;
+    padding: 0 10px;
+    color: white;
+}
+
+.header p {
+    margin-top: 12px;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+    width: 80%;
+    padding: 8px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #C50337, #0c3c9e);
+}
+
+.btn button {
+    border: none;
+    width: 50%;
+    font-size: 16px;
+    padding: 10px 8px;
+    cursor:pointer;
+}
+
+.btn button:first-child {
+    background: black;
+    color: white;
+    border-radius: 20px 0 0 20px;
+}
+
+.btn button:last-child {
+    background: white;
+    color: black;
+    border: 2px solid black;
+    border-radius: 0 20px 20px 0;
+}
+
+.cards {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 12px 0;
+    gap: 30px;
+}
+
+.card {
+     border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    width: 85%;
+    text-align: center;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.208);
+    color: white;
+    box-shadow: 8px 8px 8px 2px rgba(0, 0, 0, 0.532);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card :nth-child(1) {
+    margin: 6px 0;
+}
+
+.card :nth-child(2) {
+    margin-top: 8px;
+    margin-bottom: 14px;
+}
+
+.card :nth-child(3) {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.cards :nth-child(1) :nth-child(7),
+.cards :nth-child(1) :nth-child(8) {
+    color: rgba(255, 255, 255, 0.397)
+}
+
+.cards :nth-child(2) :nth-child(8) {
+    color: rgba(255, 255, 255, 0.397)
+}
+
+.cards> :nth-child(2) {
+    border: 2px solid white;
+    transform: scale(1.03);
+}
+
+.card p {
+    margin-top: 18px;
+}
+
+.card button {
+    border: none;
+    border-radius: 22px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    width: 80%;
+    padding: 12px 8px;
+    font-size: 16px;
+    font-weight: 700;
+    background: linear-gradient(145deg, #C50337, #0c3c9e);
+    color: white;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.532);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+.card button:hover{
+    transform: translateY(-4px) scale(1.03);
+}
+
+
+@media(min-width:600px) {
+    .price-card {
+       min-height: 100vh;
+    }
+
+    .cards {
+        margin-top: 30px;
+        flex-direction: row;
+        align-items: stretch;
+        width: 90%;
+    }
+
+    .btn {
+        max-width: 350px;
+    }
+
+    .card {
+        max-width: 320px;
+    }
+}
